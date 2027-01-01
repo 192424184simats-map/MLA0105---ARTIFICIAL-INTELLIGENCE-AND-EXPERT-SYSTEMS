@@ -1,1 +1,0 @@
-Code screenshots for Experiments 01–10 belong in this folder. JPG files are not yet present.
